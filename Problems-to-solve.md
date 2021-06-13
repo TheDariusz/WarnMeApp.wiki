@@ -1,5 +1,5 @@
 Many to many Hibernate mapping with dictionary type table:
-[problem schema](https://1drv.ms/u/s!AjSV788B4Vy4hdIicbpnmNq8dBoDGw?e=GR3nbZ)
+[problem schema](https://1drv.ms/u/s!AjSV788B4Vy4hdIicbpnmNq8dBoDGw?e=XT07SV)
 
 Code of entities that I unsuccessfully tested:
 ```java
